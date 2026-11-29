@@ -1,0 +1,14 @@
+<items gfxroot="gfx/items/" version="1">
+    <passive name="Flash Drive"
+        description="DMG up"
+        gfx="flash_drive_beta.png"
+        quality="2"
+        cache="damage" />
+
+    <passive id="1" name="Dade Flash Drive"
+        description="What secrets of Dad’s are kept on it?"
+        gfx="dade_flash_drive.png"
+        quality="3"
+        tags="dodep"
+        cache="damage" />
+</items>
