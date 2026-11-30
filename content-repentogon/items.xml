@@ -1,0 +1,14 @@
+<items gfxroot="gfx/items/" version="1" deathanm2="gfx/fdeath items.anm2">
+    <passive id="1" name="Flash Drive"
+        description="DMG up"
+        gfx="flash_drive_beta.png"
+        quality="2"
+        cache="damage" />
+
+    <passive id="2" name="Dad’s Flash Drive"
+        description="What secrets of Dad’s are kept on it?"
+        gfx="dads_flash_drive.png"
+        quality="3"
+        cache="luck"
+        luck="1" />
+</items>

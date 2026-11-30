@@ -1,14 +1,11 @@
-local mod = RegisterMod("Test Mod", 1)
+local Faithless = RegisterMod("Faithless mod", 1)
 
-local FLASH_DRIVE_ID = Isaac.GetItemIdByName("Flash Drive")
+if not REPENTOGON then
+	Isaac.DebugString("[FF WARNING]: REPENTOGON Required, MISSING!")
 
-function mod:OnEvaluateCache(player, cacheFlag)
-    if cacheFlag == CacheFlag.CACHE_DAMAGE then
-        local itemCount = player:GetCollectibleNum(FLASH_DRIVE_ID)
-        if itemCount > 0 then
-            player.Damage = player.Damage + (2 * itemCount)
-        end
-    end
+	Faithless:AddCallback(ModCallbacks.MC_POST_RENDER, function()
+		Isaac.RenderText("REPENTOGON Required, MISSING!", 50, 50, 255, 255, 255, 1)
+		Isaac.RenderText("Faithless mod needs REPENTOGON!", 50, 65, 255, 255, 255, 1)
+	end)
+	return
 end
-
-mod:AddCallback(ModCallbacks.MC_EVALUATE_CACHE, mod.OnEvaluateCache)
