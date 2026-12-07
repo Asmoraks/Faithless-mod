@@ -1,0 +1,36 @@
+Faithless Mod
+Copyright (c) 2026 Asmoraks (code and configuration)
+Copyright (c) 2026 Kamiso (assets and media)
+
+This mod is licensed under different terms depending on file type.
+
+1. CODE & CONFIGURATION — CC BY-SA 4.0
+   Applies to: Lua scripts (e.g., main.lua, loc.lua, scripts/) and XML/configuration
+   files (e.g., content-repentogon/, metadata.xml).
+
+   Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
+   You may share and adapt this material for any purpose, including commercially,
+   provided that you give appropriate credit and distribute your contributions under
+   the same license.
+
+   License: https://creativecommons.org/licenses/by-sa/4.0/
+   Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+2. ASSETS & MEDIA — CC BY-NC-ND 4.0
+   Applies to: visual, audio, and design assets, including sprites, .anm2 animations,
+   shaders, sound effects, music, and text/lore in resources/ (unless explicitly
+   stated otherwise).
+
+   Licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+   International License.
+   You may share the unmodified material for non-commercial purposes, provided that
+   you give appropriate credit. You may not distribute modified versions of these
+   assets or extract/reuse them in other projects without explicit permission from
+   the copyright holder(s).
+
+   License: https://creativecommons.org/licenses/by-nc-nd/4.0/
+   Legal code: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+3. THIRD-PARTY COMPONENTS
+   Any third-party libraries or assets included in this mod remain under their
+   original licenses. Their copyright and license notices must be preserved.

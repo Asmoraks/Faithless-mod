@@ -11,4 +11,27 @@
         quality="3"
         cache="luck"
         luck="1" />
+
+    <active id="3" name="Dad’s "
+        description="test"
+        gfx="test.png"
+        quality="4"/>
+
+    <passive or active? id="4" name="Faithless book/amulet test"
+        description="test"
+        gfx="test.png"
+        quality="4"/>
+
+    <active id="5" name="Ashes of the Bible/The Burnt Bible"
+        description="Now it is useless"
+        gfx="test.png"
+        quality="0"/>
+
+    <passive id="6" name="Chocolate"
+        description="HP up"
+        gfx="test.png"
+        quality="1"
+        cache="hp"
+        hp="1"/>
+
 </items>
